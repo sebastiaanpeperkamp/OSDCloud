@@ -12,7 +12,7 @@ $OSReleaseID = '25H2' #Used to Determine Driver Pack
 $OSName = 'Windows 11 26H2 x64'
 $OSEdition = 'Enterprise'
 $OSActivation = 'Volume'
-$OSLanguage = 'nl-NL'
+$OSLanguage = 'nl-nl'
 
 # OSDVariables
 Write-Debug "Set Variables"
