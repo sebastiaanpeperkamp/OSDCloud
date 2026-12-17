@@ -9,10 +9,10 @@ $Model = (Get-MyComputerModel)
 $Manufacturer = (Get-CimInstance -ClassName Win32_ComputerSystem).Manufacturer
 $OSVersion = 'Windows 11' #Used to Determine Driver Pack
 $OSReleaseID = '25H2' #Used to Determine Driver Pack
-$OSName = 'Windows 11 25H2 x64'
+$OSName = 'Windows 11 26H2 x64'
 $OSEdition = 'Enterprise'
 $OSActivation = 'Volume'
-$OSLanguage = 'en-US'
+$OSLanguage = 'nl-NL'
 
 # OSDVariables
 Write-Debug "Set Variables"
